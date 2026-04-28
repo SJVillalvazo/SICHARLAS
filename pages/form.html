@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SICHARLAS - Registro</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="encabezado_clase" id="encabezado">
+        <h1>SICHARLAS</h1>
+    </header>
+    <nav id="menu">
+        <ul>
+            <a href="../index.html">Inicio</a>
+        </ul>
+    </nav>
+    <main class="contenedor">
+        <section id="secc1">
+            <div class="cont_text">
+                <form>
+                    <label for="nombre_p">Nombre del participante</label> <br>
+                    <input type="text" id="nombre_p"> <br>
+                    <label for="cuenta_p">Número de cuenta</label> <br>
+                    <input type="number" id="cuenta_p"> <br>
+                    <label for="charla_p">Nombre de la charla</label> <br>
+                    <input type="text" id="charla_p"> <br>
+                    <label for="cupo_p">Cupo máximo</label> <br>
+                    <input type="number" id="cupo_p"> <br><br>
+                    <button type="button" onclick="registrar_charla();">Registrar</button>
+                    <button type="reset">Cancelar</button>
+                </form>
+            </div>
+        </section>
+        <br>
+        <section id="secc2">
+            <div class="cont_text">
+                <h2>Datos del registro</h2>
+                <p id="m_usuario">Ingrese sus datos</p>
+                <p id="m_pass"></p> 
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Ucol - Sol Jacqueline Villalvazo Venegas</p>
+    </footer>
+    <script src="../js/elementos.js"></script>
+</body>
+</html>

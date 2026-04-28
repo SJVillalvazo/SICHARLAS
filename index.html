@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Formulario de Registro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-light">
+
+    <header class="bg-white py-3 border-bottom">
+        <div class="container d-flex align-items-center">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo_de_la_Universidad_de_Colima.svg" 
+                 alt="Logo UdeC" style="height: 60px;" class="me-3">
+            <div>
+                <h1 class="fs-5 mb-0 fw-bold">Sistema de Charlas</h1>
+                <p class="small mb-0 text-muted">Facultad de Telemática</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar-sicharlas text-white py-2">
+        <div class="container d-flex justify-content-between align-items-center">
+            <span class="fw-bold">SICHARLAS</span>
+            <div class="small">
+                <span class="me-3">Listado</span>
+                <span class="me-3">Charlas</span>
+                <span>Programación</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <section class="row justify-content-center">
+            <div class="col-md-12">
+                <h2 class="text-center mb-4">Registro de Panelistas | Ciclo de Charlas | 2025</h2>
+                
+                <form id="formularioRegistro" class="bg-white p-4 rounded shadow-sm">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label fs-5">Nombre Completo</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="cuenta" class="form-label fs-5">Número de Cuenta</label>
+                                <input type="text" class="form-control" id="cuenta" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <label for="charla" class="form-label fs-5">Charla</label>
+                            <select id="charla" class="form-select form-select-lg mb-3" name="charla" required>
+                                <option selected>Selecciona una charla...</option>
+                                <option value="React JS">React JS</option>
+                                <option value="Node JS">Node JS</option>
+                                <option value="Vue JS">Vue JS</option>
+                                <option value="Angular JS">Angular JS</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="cupo" class="form-label fs-5">Cupo</label>
+                            <select id="cupo" class="form-select form-select-lg mb-3" name="cupo" required>
+                                <option selected>Selecciona el cupo máximo</option>
+                                <option value="15">15</option>
+                                <option value="30">30</option>
+                                <option value="45">45</option>
+                                <option value="60">60</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Registrar</button>
+                </form>
+
+                <div class="mt-5 bg-white p-4 rounded shadow-sm">
+                    <h3 class="text-center mb-4">Panelistas Registrados</h3>
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Cuenta</th>
+                                <th>Charla</th>
+                                <th>Cupo</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tablaPanelistas"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center py-4 text-white" style="background-color: #596166;">
+        <p class="mb-0">© 2025 Universidad de Colima</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/elementos.js"></script>
+</body>
+</html>

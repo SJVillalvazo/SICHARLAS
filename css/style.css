@@ -1,0 +1,24 @@
+/* la barra verde */
+.navbar-sicharlas {
+    background-color: #A3B95C;
+    color: white;
+    padding: 10px 0;
+}
+
+/* el estlio para los enlaces de la barra */
+.navbar-sicharlas span, .navbar-sicharlas div {
+    font-size: 0.9rem;
+}
+
+
+.table thead {
+    background-color: #f2f2f2;
+}
+
+footer {
+    background-color: #596166;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
